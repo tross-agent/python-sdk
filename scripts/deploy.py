@@ -12,6 +12,8 @@ import sys
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def run_command(command, description, cwd=None):
     """Run a shell command and handle errors."""
     print(f"🔧 {description}...")
